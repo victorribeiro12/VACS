@@ -4,11 +4,11 @@ require_once 'db.php';
 
 // Mapeamento de domínios para tipos de usuário, suas pastas e arquivos iniciais
 $dominios_tipo_usuario = [
-    '@diretor.com' => ['tipo' => 'diretor', 'pasta' => 'Diretor', 'arquivo' => 'diretorA.html'],
-    '@dir.empresa.com' => ['tipo' => 'diretor', 'pasta' => 'Diretor', 'arquivo' => 'diretorA.html'],
+    '@diretor.com' => ['tipo' => 'diretor', 'Diretor' => 'Diretor', 'arquivo' => 'diretorA.html'],
+    '@dir.empresa.com' => ['tipo' => 'diretor', 'Diretor' => 'Diretor', 'arquivo' => 'diretorA.html'],
     
-    '@gerente.com' => ['tipo' => 'gerente', 'pasta' => 'Gerente', 'arquivo' => 'Gerente.html'],
-    '@ger.empresa.com' => ['tipo' => 'gerente', 'pasta' => 'Gerente', 'arquivo' => 'Gerente.html'],
+    '@gerente.com' => ['tipo' => 'gerente', 'Gerente' => 'Gerente', 'arquivo' => 'Gerente.html'],
+    '@ger.empresa.com' => ['tipo' => 'gerente', 'Gerente' => 'Gerente', 'arquivo' => 'Gerente.html'],
     
     '@secretario.com' => ['tipo' => 'secretario', 'pasta' => 'Secretaria', 'arquivo' => 'Secretaria.html'],
     '@sec.empresa.com' => ['tipo' => 'secretario', 'pasta' => 'Secretaria', 'arquivo' => 'Secretaria.html'],

@@ -1,8 +1,4 @@
 <?php
-// Este arquivo contém apenas a lógica PHP para buscar os dados.
-// Ele não deve conter nenhum código HTML.
-
-// --- Configuração da Conexão ---
 $servidor = "localhost";
 $usuario_db = "root";
 $senha_db = "";
